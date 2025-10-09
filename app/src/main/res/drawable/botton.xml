@@ -1,18 +1,42 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Declaración XML estándar -->
 
 <selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- SELECTOR: Permite definir diferentes apariencias según el estado del botón -->
+
+    <!-- Estado cuando se presiona el botón -->
     <item android:state_pressed="true">
-        <shape >
+        <!-- ITEM 1: Se activa cuando el usuario toca/presiona el botón -->
+
+        <shape>
+            <!-- SHAPE: Define la forma y estilo del botón cuando está presionado -->
             <stroke android:width="4dp" android:color="#000000"/>
+            <!-- STROKE: Borde negro de 4dp de grosor alrededor del botón -->
             <corners android:radius="50dp"/>
+            <!-- CORNERS: Esquinas redondeadas con radio de 50dp (muy redondeado) -->
             <solid android:color="#ffffff"/>
+            <!-- SOLID: Relleno blanco sólido del botón -->
         </shape>
-
-
     </item>
-    <shape >
-        <stroke android:width="4dp" android:color="#760D0D"/>
-        <corners android:radius="50dp"/>
-        <gradient android:angle="-90" android:startColor="#8C7B7B" android:endColor="#350A0A"/>
-    </shape>
+
+    <!-- Estado normal (sin presionar) -->
+    <item>
+        <!-- ITEM 2: Estado por defecto, cuando el botón NO está presionado -->
+        <!-- Al no tener atributos de estado, este es el aspecto normal -->
+        <shape>
+            <!-- SHAPE: Define la forma y estilo del botón en estado normal -->
+            <stroke android:width="4dp" android:color="#760D0D"/>
+            <!-- STROKE: Borde rojo oscuro (#760D0D) de 4dp de grosor -->
+            <corners android:radius="50dp"/>
+            <!-- CORNERS: Mismo radio de 50dp para mantener consistencia -->
+            <gradient
+                android:angle="-90"
+                android:startColor="#8C7B7B"
+                android:endColor="#350A0A"/>
+            <!-- GRADIENT: Degradado de colores -->
+            <!-- angle="-90": Dirección del degradado (de abajo hacia arriba) -->
+            <!-- startColor: Color inicial gris-rosado (#8C7B7B) -->
+            <!-- endColor: Color final rojo muy oscuro (#350A0A) -->
+        </shape>
+    </item>
 </selector>
