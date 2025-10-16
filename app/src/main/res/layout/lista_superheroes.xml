@@ -28,7 +28,7 @@
         app:layout_constraintGuide_begin="145dp" />
 
     <ImageView
-        android:id="@+id/lsIvsuperheroe"
+        android:id="@+id/lsIvFoto"
         android:layout_width="123dp"
         android:layout_height="115dp"
         android:layout_marginStart="10dp"
@@ -40,25 +40,25 @@
 
 
     <TextView
-        android:id="@+id/textView"
-        android:layout_width="74dp"
-        android:layout_height="19dp"
+        android:id="@+id/lsTvNombre"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
         android:layout_marginStart="16dp"
         android:text="Superman"
         android:textSize="16sp"
         android:textStyle="bold"
-        app:layout_constraintStart_toEndOf="@+id/lsIvsuperheroe"
+        app:layout_constraintStart_toEndOf="@+id/lsIvFoto"
         app:layout_constraintTop_toTopOf="@+id/guideline" />
 
     <TextView
-        android:id="@+id/textView2"
+        android:id="@+id/lsLvSlug"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginStart="16dp"
-        android:layout_marginTop="8dp"
+        android:layout_marginTop="36dp"
         android:text="Clark kent"
         android:textSize="12sp"
-        app:layout_constraintStart_toEndOf="@+id/lsIvsuperheroe"
-        app:layout_constraintTop_toBottomOf="@+id/textView" />
+        app:layout_constraintStart_toEndOf="@+id/lsIvFoto"
+        app:layout_constraintTop_toBottomOf="@id/guideline" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
